@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keerthana Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#internships">Internships</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+    <h1>Hello, I'm <span>KEERTHANA.S</span></h1>
+    <h2 class="typing"></h2>
+</section>
+
+<!-- About -->
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate student and tech enthusiast with strong interest in programming, IoT, and embedded systems.
+        I have knowledge in Java, Python, and C along with Digital Electronics concepts.
+        I enjoy developing real-world applications and smart systems that solve practical problems.
+        I am always eager to learn new technologies and improve my technical skills.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Professional Skills</h2>
+    <div class="skills-container">
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">C</div>
+        <div class="skill">Digital Electronics</div>
+        <div class="skill">IoT</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects (2+)</h2>
+
+    <div class="project-box" onclick="toggleProject('agri')">🌱 Agriculture Monitoring System</div>
+    <div id="agri" class="project-details">
+        <p>
+            Developed a smart agriculture monitoring system using IoT sensors to track soil moisture and environmental conditions.
+            The system helps farmers make better decisions for irrigation and crop management.
+            It improves efficiency by reducing water usage and increasing productivity.
+            This project integrates hardware and software for real-time monitoring.
+            Demonstrates practical IoT application in agriculture.
+        </p>
+    </div>
+
+    <div class="project-box" onclick="toggleProject('dominos')">🍕 Domino’s App Clone</div>
+    <div id="dominos" class="project-details">
+        <p>
+            Developed a food ordering application inspired by Domino’s with a user-friendly interface.
+            Users can browse menu items, select food, and simulate ordering process.
+            Focused on clean UI and smooth navigation.
+            Implemented item selection and order summary.
+            This project improved frontend development and design skills.
+        </p>
+    </div>
+</section>
+
+<!-- Internships -->
+<section id="internships">
+    <h2>Internships & Experience</h2>
+    <div class="card">IoT Embedded Systems Internship 🏅</div>
+    <div class="card">Digital Electronics Internship ⚡</div>
+</section>
+
+<!-- Resume -->
+<section id="resume">
+    <h2>My Resume</h2>
+    <div class="project-box" onclick="toggleProject('resumeDetails')">📄 View Resume</div>
+    <div id="resumeDetails" class="project-details">
+        <p><strong>Name:</strong> KEERTHANA S</p>
+        <p><strong>Email:</strong> <a href="mailto:keerthi241206@gmail.com">keerthi241206@gmail.com</a></p>
+        <p><strong>Location:</strong> Triplicane, Chennai</p>
+
+        <h3>Career Objective</h3>
+        <p>
+            Passionate student interested in software development and IoT.
+            Aiming to build innovative solutions and enhance technical skills.
+        </p>
+
+        <h3>Education</h3>
+        <p>Degree: B.E in Electronics and Communication Engineering</p>
+        <p>College: Panimalar Engineering College</p>
+        <p>Year: II year</p>
+        <p>CGPA: 8.75</p>
+
+        <h3>Skills</h3>
+        <p>Java, Python, C, Digital Electronics, IoT</p>
+
+        <h3>Projects</h3>
+        <p>Agriculture Monitoring System</p>
+        <p>Domino’s App Clone</p>
+
+        <br>
+        <a href="resume.pdf" download class="btn">📄 Download Resume</a>
+    </div>
+</section>
+
+<!-- Certificates -->
+<section id="certificates">
+    <h2>Certificates</h2>
+    <div class="card">Embedded Systems Certification 💻</div>
+    <div class="card">IoT Certification 🌐</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="card">
+    <h2>Contact Me</h2>
+    <p>📧 <a href="mailto:keerthi241206@gmail.com">keerthi241206@gmail.com</a></p>
+    
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>✨ Created by Keerthana | 2026</p>
+</footer>
+
+<!-- Script -->
+<script>
+const text = "Java Developer | IoT Enthusiast | Embedded Systems";
+let i = 0;
+
+function typingEffect() {
+    if (i < text.length) {
+        document.querySelector(".typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect, 80);
+    }
+}
+typingEffect();
+
+function toggleProject(id) {
+    let el = document.getElementById(id);
+    el.style.display = (el.style.display === "block") ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

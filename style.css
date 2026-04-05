@@ -1,0 +1,41 @@
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+
+    background: radial-gradient(circle at 20% 30%, #6a11cb, transparent 40%),
+                radial-gradient(circle at 80% 70%, #00c6ff, transparent 40%),
+                linear-gradient(135deg, #0f0c29, #1a1a40);
+    min-height: 100vh;
+}
+
+a { color: #00ffff; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Navbar */
+header { position: sticky; top: 0; background: rgba(0,0,0,0.6); padding: 10px 0; z-index: 100; }
+nav ul { list-style: none; display: flex; justify-content: center; margin: 0; padding: 0; }
+nav ul li { margin: 0 15px; }
+nav ul li a { color: #fff; font-weight: bold; transition: 0.3s; }
+nav ul li a:hover { color: #00ffff; }
+
+/* Hero */
+.hero { text-align: center; padding: 100px 20px 50px; }
+.hero h1 span { color: #00ffff; }
+
+/* Cards & Sections */
+.card { background: rgba(255,255,255,0.1); padding: 20px; margin: 20px auto; max-width: 800px; border-radius: 10px; }
+.skills-container { display: flex; flex-wrap: wrap; justify-content: center; }
+.skill { background: rgba(0,255,255,0.2); margin: 5px; padding: 10px 15px; border-radius: 5px; }
+
+/* Projects */
+.project-box { background: rgba(0,255,255,0.2); padding: 15px; margin: 10px auto; max-width: 700px; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+.project-box:hover { background: rgba(0,255,255,0.4); }
+.project-details { display: none; background: rgba(255,255,255,0.1); padding: 15px; margin: 5px auto; max-width: 700px; border-radius: 5px; }
+
+/* Buttons */
+.btn { background: #00ffff; color: black; padding: 10px 20px; border-radius: 5px; display: inline-block; margin-top: 10px; }
+
+/* Footer */
+footer { text-align: center; padding: 20px; background: rgba(0,0,0,0.5); }
